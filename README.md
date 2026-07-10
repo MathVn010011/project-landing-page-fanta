@@ -10,6 +10,10 @@ A landing page for the product orange FANTA as a project that I practice HTML st
 * JavaScript Vanilla (Animations)
 * BEM Methodology (Block, Element, Modifier)
 
-## How to run
+## Live demo
+You can chack live of this project here:
+https://landing-page-fanta.netlify.app/
+
+## How to run locally
 1. CLone this repository or download the files;
 2. Open the `index.html` file directly in any modern web browser.
