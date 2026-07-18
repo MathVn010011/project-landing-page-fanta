@@ -54,3 +54,73 @@ tl1.to(
   },
   'orange'
 )
+
+
+let tl2 = gsap.timeline({
+  scrollTrigger: {
+    trigger: '.store',
+    start: '0% 95%',
+    end: '20% 50%',
+    scrub: true,
+  },
+});
+
+tl2.from(
+  '#Coca-Cola',
+  {
+    rotate: '-90deg',
+    left: '-110%',
+    top: '110%',
+  },
+  'store'
+)
+
+tl2.from(
+  '#lemon-coca',
+  {
+    rotate: '-90deg',
+    left: '-100%',
+    top: '110%',
+  },
+  'store'
+)
+
+tl2.from(
+  '#Pepsi',
+  {
+    top: '110%',
+    left: '110%',
+    rotate: '90deg',
+  },
+  'store'
+)
+
+tl2.from(
+  '#lemon-pepsi',
+  {
+    top: '110%',
+    left: '100%',
+    rotate: '90deg',
+  },
+  'store'
+)
+
+tl2.to(
+  '#fanta',
+  {
+    top: '212.25%',
+    left: '33.5%',
+    width: '33%',
+  },
+  'store'
+)
+
+tl2.to(
+  '#sliced-orange',
+  {
+    top: '204%',
+    left: '41.25%',
+    width: '18%',
+  },
+  'store'
+)
