@@ -1,4 +1,4 @@
-/* Global*/
+/* Global */
 @font-face {
   font-family: Product Sans;
   src: url('assets/fonts/Product\ Sans\ Bold.ttf');
@@ -11,23 +11,24 @@
   font-family: Product Sans;
 }
 
-html, body {
+html,
+body {
   height: 100%;
-  width: 100%; 
+  width: 100%;
   /* Dificult to scrwoll on mobile devices, so I commented it out. */
   /* overflow-x: hidden; */
   background-color: orangered;
   background: linear-gradient(150deg, rgba(255, 166, 0), rgba(255, 94, 0))
 }
 
-body::-webkit-scrollbar{
-  display:  none;
+body::-webkit-scrollbar {
+  display: none;
 }
 
 /* Navigation */
 nav {
   width: 100%;
-  height: 100vh; 
+  height: 100vh;
 }
 
 .nav-container {
@@ -40,7 +41,7 @@ nav {
   z-index: 99;
 }
 
-.nav-container a{
+.nav-container a {
   font-size: 20px;
   color: white;
   text-decoration: none;
@@ -51,7 +52,7 @@ nav {
   gap: 80px;
 }
 
-.nav-container img{
+.nav-container img {
   width: 25px;
   height: 25px;
   object-fit: cover
@@ -113,19 +114,20 @@ nav {
 }
 
 .hero h1 {
-font-size: 25vw;
-color: #fff;
+  font-size: 25vw;
+  color: #fff;
 }
 
 /* Flavor change section */
-.flavor-change{
+.flavor-change {
   display: flex;
   width: 100%;
   height: 100vh;
   background-color: #4d231c;
 }
 
-.left-side, .right-side {
+.left-side,
+.right-side {
   display: flex;
   align-items: flex-start;
   justify-content: center;
@@ -135,18 +137,18 @@ color: #fff;
   height: 100%;
 }
 
-.left-side svg{
+.left-side svg {
   margin-top: 50vh;
   width: 90%;
   transform: rotateX(50deg);
 }
 
-.right-side h2{
+.right-side h2 {
   color: #fff;
   font-size: 5vw;
 }
 
-.right-side p{
+.right-side p {
   color: #fff;
   font-size: 1vw;
   width: 80%;
@@ -175,12 +177,13 @@ color: #fff;
   gap: 2vh
 }
 
-.card h3{
+.card h3 {
   margin-top: 40vh;
   font-size: 3vw;
   color: #000;
 }
-.card button{
+
+.card button {
   background-color: rgb(255, 149, 0);
   color: #fff;
   font-size: 1vw;
@@ -194,7 +197,7 @@ color: #fff;
   top: -15%;
   left: 50%;
   width: 60vh;
-  transform: translate(-50%, 0%); 
+  transform: translate(-50%, 0%);
 }
 
 #Pepsi {
@@ -202,12 +205,13 @@ color: #fff;
   top: -15%;
   left: 50%;
   width: 60vh;
-  transform: translate(-50%, 0%); 
+  transform: translate(-50%, 0%);
 }
+
 .lemon {
   position: absolute;
   top: -35%;
   left: 50%;
   width: 25vw;
-  transform: translate(-50%, 0%); 
+  transform: translate(-50%, 0%);
 }
